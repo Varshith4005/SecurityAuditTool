@@ -1,0 +1,5 @@
+[2025-08-31 12:54:40] ✅ Firewall is secure.
+[2025-08-31 12:55:01] ✅ Firewall is secure.
+[2025-08-31 12:55:03] ✅ SSH Configuration is secure.
+[2025-08-31 12:55:06] ❌ Outdated Packages issue detected!
+[2025-08-31 12:55:08] ❌ Suspicious Processes issue detected!
